@@ -118,3 +118,7 @@ All rights reserved.
 
 ## Contact
 For questions or support, please contact the repository owner.
+
+
+
+<a href="https://deepwiki.com/NMahnaff/MedBotPro"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
